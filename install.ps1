@@ -8,7 +8,6 @@ scoop install main/gcc
 scoop install main/git
 git config --global credential.helper manager
 reg import "$Home\scoop\apps\git\current\install-context.reg"
-scoop install main/jdtls
 scoop install main/mise
 scoop install main/msys2
 
