@@ -24,6 +24,7 @@ scoop install extras/kanata
 scoop install extras/krita
 scoop install extras/obs-studio
 scoop install extras/qbittorrent
+scoop install extras/rstudio
 scoop install extras/rufus
 scoop install extras/soapui
 scoop install extras/sumatrapdf
