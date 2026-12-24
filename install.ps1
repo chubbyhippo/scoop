@@ -42,8 +42,5 @@ reg import "$Home\scoop\apps\vscode\current\install-context.reg"
 scoop install extras/vscodium
 reg import "$Home\scoop\apps\vscodium\current\install-context.reg"
 
-scoop bucket add nerd-fonts
-scoop install nerd-fonts/JetBrainsMono-NF-Mono
-
 scoop bucket add sysinternals
 scoop install sysinternals/zoomit
