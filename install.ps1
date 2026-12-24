@@ -4,6 +4,7 @@ reg import "$Home\scoop\apps\7zip\current\install-context.reg"
 scoop install main/adb
 scoop install main/apktool
 scoop install main/curl
+scoop install main/fd
 scoop install main/gcc
 scoop install main/ghostscript
 scoop install main/git
