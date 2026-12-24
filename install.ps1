@@ -12,6 +12,7 @@ reg import "$Home\scoop\apps\git\current\install-context.reg"
 scoop install main/mise
 scoop install main/msys2
 scoop install main/pandoc
+scoop install main/poppler
 scoop install main/r
 
 scoop bucket add extras
