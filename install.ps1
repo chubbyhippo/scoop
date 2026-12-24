@@ -5,6 +5,7 @@ scoop install main/adb
 scoop install main/apktool
 scoop install main/aspell
 scoop install main/curl
+scoop install main/diffutils
 scoop install main/fd
 scoop install main/findutils
 scoop install main/gcc
