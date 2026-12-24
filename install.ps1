@@ -47,6 +47,3 @@ scoop install nerd-fonts/JetBrainsMono-NF-Mono
 
 scoop bucket add sysinternals
 scoop install sysinternals/zoomit
-
-scoop bucket add scoop-misc https://github.com/kiennq/scoop-misc
-scoop install emacs-k
