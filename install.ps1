@@ -36,7 +36,6 @@ scoop install extras/rufus
 scoop install extras/sumatrapdf
 scoop install extras/tor-browser
 scoop install extras/winscp
-scoop install extras/vlc
 scoop install extras/vscode
 reg import "$Home\scoop\apps\vscode\current\install-context.reg"
 scoop install extras/vscodium
