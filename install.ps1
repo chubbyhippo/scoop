@@ -25,7 +25,6 @@ scoop bucket add extras
 scoop install extras/bruno
 scoop install extras/chromium
 scoop install extras/dbeaver
-scoop install extras/gimp
 scoop install extras/gpg4win
 scoop install extras/kanata
 scoop install extras/mpv
