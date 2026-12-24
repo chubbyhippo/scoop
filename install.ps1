@@ -27,7 +27,6 @@ scoop install extras/chromium
 scoop install extras/dbeaver
 scoop install extras/gimp
 scoop install extras/gpg4win
-scoop install extras/inkscape
 scoop install extras/kanata
 scoop install extras/krita
 scoop install extras/mpv
