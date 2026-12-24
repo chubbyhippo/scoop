@@ -19,6 +19,7 @@ scoop install main/msys2
 scoop install main/pandoc
 scoop install main/poppler
 scoop install main/r
+scoop install main/ripgrep
 
 scoop bucket add extras
 scoop install extras/bruno
