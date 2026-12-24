@@ -30,7 +30,6 @@ scoop install extras/gpg4win
 scoop install extras/inkscape
 scoop install extras/kanata
 scoop install extras/krita
-scoop install extras/obs-studio
 scoop install extras/qbittorrent
 scoop install extras/rstudio
 scoop install extras/rufus
