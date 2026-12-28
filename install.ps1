@@ -51,6 +51,7 @@ scoop install extras/winscp
 
 scoop bucket add java
 scoop install java/openjdk
+scoop install java/visualvm
 
 scoop bucket add sysinternals
 scoop install sysinternals/zoomit
