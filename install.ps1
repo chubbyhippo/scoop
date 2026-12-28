@@ -49,5 +49,7 @@ scoop install extras/sumatrapdf
 scoop install extras/tor-browser
 scoop install extras/winscp
 
+scoop bucket add java
+
 scoop bucket add sysinternals
 scoop install sysinternals/zoomit
