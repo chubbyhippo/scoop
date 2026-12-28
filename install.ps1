@@ -25,6 +25,7 @@ scoop install main/mise
 scoop install main/msys2
 scoop install main/pandoc
 scoop install main/poppler
+scoop install main/python
 scoop install main/r
 scoop install main/racket
 scoop install main/ripgrep
