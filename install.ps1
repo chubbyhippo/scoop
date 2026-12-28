@@ -22,6 +22,7 @@ scoop install main/jdtls
 scoop install main/jq
 scoop install main/llvm
 scoop install main/make
+scoop install main/maven
 scoop install main/mise
 scoop install main/msys2
 scoop install main/pandoc
