@@ -30,6 +30,7 @@ scoop install main/python
 scoop install main/r
 scoop install main/racket
 scoop install main/ripgrep
+scoop install main/unzip
 
 scoop bucket add extras
 scoop install extras/bruno
