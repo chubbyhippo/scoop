@@ -50,6 +50,7 @@ scoop install extras/tor-browser
 scoop install extras/winscp
 
 scoop bucket add java
+scoop install java/openjdk
 
 scoop bucket add sysinternals
 scoop install sysinternals/zoomit
