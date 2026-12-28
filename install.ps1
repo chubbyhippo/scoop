@@ -16,6 +16,7 @@ scoop install main/ghostscript
 scoop install main/git
 git config --global credential.helper manager
 reg import "$Home\scoop\apps\git\current\install-context.reg"
+scoop install main/go
 scoop install main/imagemagick
 scoop install main/jdtls
 scoop install main/jq
