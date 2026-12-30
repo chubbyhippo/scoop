@@ -55,5 +55,8 @@ scoop install java/jmc
 scoop install java/openjdk
 scoop install java/visualvm
 
+scoop bucket add scoop-clojure https://github.com/littleli/scoop-clojure
+scoop install babashka
+
 scoop bucket add sysinternals
 scoop install sysinternals/zoomit
