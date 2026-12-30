@@ -28,6 +28,7 @@ scoop install main/maven
 scoop install main/mise
 scoop install main/msys2
 scoop install main/pandoc
+scoop install main/pkgconf
 scoop install main/poppler
 scoop install main/python
 scoop install main/r
