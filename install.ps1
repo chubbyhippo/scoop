@@ -21,6 +21,7 @@ scoop install main/gradle
 scoop install main/imagemagick
 scoop install main/jdtls
 scoop install main/jq
+scoop install main/leiningen
 scoop install main/llvm
 scoop install main/make
 scoop install main/maven
