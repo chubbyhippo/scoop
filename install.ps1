@@ -43,6 +43,7 @@ scoop install extras/eask-cli
 scoop install extras/gpg4win
 scoop install extras/kanata
 scoop install extras/mpv
+scoop install extras/mupdf
 scoop install extras/qbittorrent
 scoop install extras/rstudio
 scoop install extras/rufus
